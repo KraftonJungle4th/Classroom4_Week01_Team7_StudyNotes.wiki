@@ -23,5 +23,5 @@
 
 # 목차
 이 위키에는 다음 페이지가 포함됩니다:
-* [머릿말](https://github.com/KraftonJungle4th/Classroom4_Week01_Team7_StudyNotes/wiki/Home) - 현재 페이지
+* [Home](https://github.com/KraftonJungle4th/Classroom4_Week01_Team7_StudyNotes/wiki/Home) - 현재 페이지
 * [2024.01.12(금) 코어타임 회의](https://github.com/KraftonJungle4th/Classroom4_Week01_Team7_StudyNotes/wiki/2024.01.12(%EA%B8%88)-%EC%BD%94%EC%96%B4%ED%83%80%EC%9E%84-%ED%9A%8C%EC%9D%98)
