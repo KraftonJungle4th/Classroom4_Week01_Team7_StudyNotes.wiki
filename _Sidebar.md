@@ -1,0 +1,1 @@
+Add a custom sidebar 버튼을 눌렀더니 Create new page가 나왔다.
