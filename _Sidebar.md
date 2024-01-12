@@ -1,1 +1,2 @@
-Add a custom sidebar 버튼을 눌렀더니 Create new page가 나왔다.
+* [목차](https://github.com/KraftonJungle4th/Classroom4_Week01_Team7_StudyNotes/wiki)
+* [2024.01.12(금) 코어타임 회의](https://github.com/KraftonJungle4th/Classroom4_Week01_Team7_StudyNotes/wiki/2024.01.12(%EA%B8%88)-%EC%BD%94%EC%96%B4%ED%83%80%EC%9E%84-%ED%9A%8C%EC%9D%98)
