@@ -1,1 +1,0 @@
-Add a custom footer를 눌렀더니 Create new page가 나왔다.
